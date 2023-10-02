@@ -4,6 +4,11 @@ In order to set up Daisy you have to create a DynamicMenuRegistry.
 ---------------------------------------------------------------------------
 
 ```java
+package ...;
+
+import dev.emmily.daisy.api.menu.types.dynamic.registry.DynamicMenuRegistry;
+import dev.emmily.daisy.core.DaisySetup;
+
 public class ExamplePlugin extends JavaPlugin {
   private DynamicMenuRegistry registry;
 
