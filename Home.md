@@ -1,12 +1,10 @@
 Welcome to the daisy wiki!
 
-# Index
-
 ---------------------------------------------------------------------------
 
-* [`Simple menus`]
-* [`Layout menus`]
-* [`Dynamic menus`]
-* [`Dynamic layout menus`]
-* [`Paginated menus`]
+* [`Simple menus`](https://github.com/emmily-development/daisy/wiki/)
+* [`Layout menus`](https://github.com/emmily-development/daisy/wiki/)
+* [`Dynamic menus`](https://github.com/emmily-development/daisy/wiki/)
+* [`Dynamic layout menus`](https://github.com/emmily-development/daisy/wiki/)
+* [`Paginated menus`](https://github.com/emmily-development/daisy/wiki/)
 
