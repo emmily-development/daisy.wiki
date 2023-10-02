@@ -1,7 +1,3 @@
-<h1>Setup# </h1>
-
----------------------------------------------------------------------------
-
 Here you'll learn how to set up Daisy in your own plugin.
 In order to set up Daisy you have to create a DynamicMenuRegistry.
 
